@@ -1,0 +1,10 @@
+{
+  "ticket_id": "PLAT-412",
+  "title": "Improve checkout performance and add retry logic",
+  "story": "As a customer, I want checkout to be faster and reliable so I can finish paying.",
+  "acceptance_criteria": [],
+  "dependencies": [],
+  "story_points": 21,
+  "has_owner": false,
+  "has_test_notes": false
+}
